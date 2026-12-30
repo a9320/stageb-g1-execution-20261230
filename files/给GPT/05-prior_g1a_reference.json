@@ -1,0 +1,44 @@
+{
+  "captured_at": "2026-12-30T13:40:53.584088+08:00",
+  "archive_path": "D:\\desk-top\\NVIDIA DGX Spark黑客松\\假期计划\\阿里云Agent攻防挑战赛\\G1-A-终验归档-20261227.zip",
+  "archive_bytes": 193106,
+  "archive_sha256": "1ee827e13adbb04ba7200bdfce4efede254542cb536e3bc5534b8fb0a1a6454e",
+  "expected_archive_bytes": 193106,
+  "expected_archive_sha256": "1ee827e13adbb04ba7200bdfce4efede254542cb536e3bc5534b8fb0a1a6454e",
+  "archive_sha_match": true,
+  "zip_entries_total": 108,
+  "zip_files_total": 108,
+  "zip_uncompressed_total": 1138717,
+  "zip_content_files_excl_manifests": 106,
+  "zip_content_uncompressed_excl_manifests": 1125246,
+  "manifest_md_bytes": 2270,
+  "manifest_md_sha256": "fd7ce43e4a234c139d03c38636d181566d0785f74d009245cf6e21757b9512e6",
+  "expected_manifest_md_bytes": 2270,
+  "expected_manifest_md_sha256": "fd7ce43e4a234c139d03c38636d181566d0785f74d009245cf6e21757b9512e6",
+  "manifest_md_match": true,
+  "manifest_sha256_txt_bytes": 11201,
+  "manifest_sha256_txt_sha256": "94edaeff83cce5c74eecad167293350ed999d7bb7ae6a00900f15518dc3bc1e9",
+  "expected_manifest_sha256_txt_bytes": 11201,
+  "expected_manifest_sha256_txt_sha256": "94edaeff83cce5c74eecad167293350ed999d7bb7ae6a00900f15518dc3bc1e9",
+  "manifest_sha256_txt_match": true,
+  "referenced_this_round": true,
+  "not_copied_into_new_evidence_dir": true,
+  "recollected_this_round": [
+    "C/E/F disk free space (Win32_LogicalDisk)",
+    "E:\\bench-pilot-20261227 ACL (icacls)",
+    "WSL distro list + status (wsl -l -v / wsl --status)",
+    "Windows firewall profiles + rules count/hash (Get-NetFirewallProfile / Get-NetFirewallRule)",
+    "related services + processes (docker/wsl/vmmem/containerd)",
+    "old 10 files under E:\\bench-pilot-20261227 (name/size/sha256/allocation_size/file_id)",
+    "is_admin + whoami"
+  ],
+  "not_recollected_and_reason": [
+    "Historical G1-A evidence items (Docker Desktop version/info/context/inventory, ownership/cleanup test, proxy tests, firewall scope test, Job Object/S1/S2 test): already finalized and accepted by R-6 (35/35 PASS); taskbook G1-A A says do not redo/overwrite/copy; only archive identity recorded."
+  ],
+  "old10_summary": {
+    "file_count": 10,
+    "total_logical_bytes": 1006072,
+    "total_allocation_bytes": 1021768,
+    "total_compressed_bytes": 1006072
+  }
+}
